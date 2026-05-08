@@ -1,4 +1,4 @@
-# dune-ndlar
+# dune-nd-lar
 ND-LAr code for DUNE's Phlex-based software stack
 
 ## Copyright and Licensing
